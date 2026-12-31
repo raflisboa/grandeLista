@@ -1,4 +1,9 @@
 # A Grande Lista
+
+**Status:** Curadoria · **Tipo:** Documentação / Referências · **Licença:** GPL-3.0
+
+## Objetivo
+
 Lista de links úteis para desenvolvimento de Software em geral. Atualizada e revisada regularmente.
 
 ## Índice
@@ -29,7 +34,6 @@ Lista de links úteis para desenvolvimento de Software em geral. Atualizada e re
 
 - [Em breve](google.com)
 
-
 ## UX/UI
 
 - [Browser Frames](https://browserframe.com/)
@@ -45,8 +49,15 @@ Lista de links úteis para desenvolvimento de Software em geral. Atualizada e re
 - [Readme.so](https://readme.so/)
 - [frontend tools](https://murtazajoo.me/tools/)
 
-
 ## Contribuir
 
 Se você deseja contribuir para este repositório, basta criar uma nova branch a partir da branch `main`, fazer suas alterações e enviar uma pull request.
 Lista inspirada nesse [post](https://dev.to/hy_piyush/must-have-websites-for-every-frontend-web-developer-3ajm).
+
+## Licença e contato
+
+Distribuído sob a licença **GPL-3.0** (consulte `LICENSE`).
+
+- **Portfólio:** [raflisboa.github.io/site](https://raflisboa.github.io/site/)
+- **E-mail:** rafael.lisboa0@gmail.com
+- **LinkedIn:** [linkedin.com/in/raflisboa](https://www.linkedin.com/in/raflisboa/)
